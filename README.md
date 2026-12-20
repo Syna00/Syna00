@@ -5,7 +5,7 @@
 ###
 
 <div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWdzcDZnN29xZXU5OXI5dG8yNnN2d2d0YnJkcGdha2UweWw2a2t6YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif"  />
+  <img data-importer="image" height="250" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWdzcDZnN29xZXU5OXI5dG8yNnN2d2d0YnJkcGdha2UweWw2a2t6YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif"  />
 </div>
 
 ###
