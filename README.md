@@ -4,13 +4,13 @@
 
 ###
 
-<div data-importer="image" align="center">
+<div data-importer="image" align="left">
   <img data-importer="image" height="250" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWdzcDZnN29xZXU5OXI5dG8yNnN2d2d0YnJkcGdha2UweWw2a2t6YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif"  />
 </div>
 
 ###
 
-<div data-importer="techs" align="center">
+<div data-importer="techs" align="right">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
