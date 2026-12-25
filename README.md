@@ -12,7 +12,7 @@
 
 ###
 
-<p data-importer="text" align="center">Hello world! I'm Sinatrio Seto Wahyudi, a Computer Engineering student at Diponegoro University. I'm passionate about robotics and cybersecurity, and I'm currently diving into machine learning to see how far intelligent systems can go.</p>
+<p data-importer="text" align="center">Hello, world! I'm Sinatrio Seto Wahyudi, a Computer Engineering student at Diponegoro University with a strong interest in robotics and cybersecurity. I'm currently exploring artificial intelligence, particularly machine learning and computer vision, with a curiosity about how far intelligent systems can go. I enjoy learning how things work and turning ideas into systems that can sense, decide, and act securely in the real world.</p>
 
 ###
 
